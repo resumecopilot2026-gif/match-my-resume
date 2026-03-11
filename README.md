@@ -16,7 +16,7 @@ Resume Copilot is an AI-powered platform that helps users optimize their resumes
 - Predict salary range
 - Download tailored resume
 
-# Tech Stack
+## Tech Stack
 
 ### Backend
 - Java 17
