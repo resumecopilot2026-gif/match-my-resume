@@ -60,7 +60,7 @@ Resume Copilot is an AI-powered platform that helps users optimize their resumes
 
 Frontend → API Gateway → Microservices → DB / Kafka / AI Provider / Search / File Storage
 
-## Event Flow
+## Event Flow 
 
 - resume_uploaded
 - jd_uploaded
